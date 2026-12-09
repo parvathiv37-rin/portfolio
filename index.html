@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Parvathi V | BCA Student Portfolio</title>
+  <meta name="description" content="Portfolio of Parvathi V, a first-year BCA student learning programming and building projects.">
+  <!-- Cute fonts (need internet; the page falls back to rounded system fonts offline) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Pacifico&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ===== NAVIGATION ===== -->
+<header class="navbar">
+  <a href="#home" class="logo">Parvathi<span>.V</span></a>
+  <nav id="navMenu" aria-label="Main navigation">
+    <a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a>
+    <a href="#achievements">Achievements</a><a href="#projects">Projects</a>
+    <a href="#certifications">Certifications</a><a href="#activities">Activities</a><a href="#contact">Contact</a>
+  </nav>
+  <button id="themeBtn" class="icon-btn" aria-label="Switch light or dark mode">🌙</button>
+  <button id="menuBtn" class="icon-btn menu-btn" aria-label="Open menu" aria-expanded="false">☰</button>
+</header>
+
+<main>
+<!-- ===== HERO ===== -->
+<section id="home" class="hero">
+  <div class="floaters" aria-hidden="true"><span>♡</span><span>{ }</span><span>✿</span><span>&lt;/&gt;</span><span>★</span><span>print("hi")</span></div>
+  <div class="container hero-grid">
+    <div>
+      <p class="hello">Hello, I'm</p>
+      <h1>Parvathi V</h1>
+      <p class="role">BCA 1st-Year Student | <span id="typed"></span><span class="cursor">|</span></p>
+      <p class="college">🎓 Jain Deemed-to-be University, Kochi</p>
+      <!-- EDIT: change this introduction -->
+      <p class="lead">An enthusiastic BCA student passionate about programming, technology, problem-solving, and building creative digital solutions. Currently exploring the world of computer science and developing practical skills through projects and continuous learning.</p>
+      <div class="btns">
+        <a class="btn primary" href="resume.pdf" download>Download Resume</a>
+        <a class="btn ghost" href="#projects">View My Projects</a>
+      </div>
+      <div class="socials">
+        <a href="https://github.com/your-username" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/your-username" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+    <div class="photo-frame">
+      <!-- EDIT: replace the span with <img src="images/photo.jpg" alt="Parvathi V"> -->
+      <span>PV</span>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section id="about" class="section alt">
+  <div class="container reveal">
+    <h2 class="title">About Me</h2>
+    <div class="two-col">
+      <div>
+        <!-- EDIT: write these in your own words -->
+        <p>I'm a first-year BCA student at Jain Deemed-to-be University, Kochi. I chose BCA because I enjoy figuring out how software works and want to build things people can use.</p>
+        <p>I'm especially curious about programming, web development and problem-solving. Right now I'm learning the basics of C, Python and Java, and practising HTML, CSS and JavaScript by building small projects.</p>
+        <p>My goal is to build a strong foundation in computer science, take part in hackathons and coding events, and grow into a software developer who keeps learning.</p>
+      </div>
+      <div class="grid one">
+        <div class="card"><h3>🎯 Learning Goals</h3><p>Master programming basics, data structures and Git.</p></div>
+        <div class="card"><h3>🚀 Career Aspirations</h3><p>Software development, web development or data roles.</p></div>
+        <div class="card"><h3>💡 Interests</h3><p>Problem-solving, web design and creative coding.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SKILLS (filled by script.js) ===== -->
+<section id="skills" class="section">
+  <div class="container reveal">
+    <h2 class="title">Technical Skills</h2>
+    <p class="sub">The bars show how comfortable I am right now. Remove a skill with ✕ or add your own below.</p>
+    <div id="skillsGrid" class="grid"></div>
+    <form id="skillForm" class="inline-form">
+      <select id="skillGroup" aria-label="Skill group"></select>
+      <input id="skillName" type="text" placeholder="New skill, e.g. React basics" aria-label="Skill name" required>
+      <select id="skillLevel" aria-label="Skill level">
+        <option value="25">Just started</option><option value="50">Learning</option><option value="75">Comfortable</option>
+      </select>
+      <button class="btn primary" type="submit">Add skill</button>
+    </form>
+  </div>
+</section>
+
+<!-- ===== ACHIEVEMENTS ===== -->
+<section id="achievements" class="section featured">
+  <div class="container reveal">
+    <h2 class="title">Achievements</h2>
+    <p class="sub">Entries marked <b>Sample</b> are placeholders. Replace them with your real achievements in <code>js/script.js</code>.</p>
+    <div id="achFilters" class="filters"></div>
+    <div id="achGrid" class="grid"></div>
+  </div>
+</section>
+
+<!-- ===== PROJECTS ===== -->
+<section id="projects" class="section">
+  <div class="container reveal">
+    <h2 class="title">Projects</h2>
+    <div id="projectGrid" class="grid"></div>
+  </div>
+</section>
+
+<!-- ===== CERTIFICATIONS ===== -->
+<section id="certifications" class="section alt">
+  <div class="container reveal">
+    <h2 class="title">Certifications</h2>
+    <div id="certGrid" class="grid"></div>
+  </div>
+</section>
+
+<!-- ===== ACTIVITIES ===== -->
+<section id="activities" class="section">
+  <div class="container reveal">
+    <h2 class="title">Workshops and Activities</h2>
+    <div id="activityTimeline" class="timeline"></div>
+  </div>
+</section>
+
+<!-- ===== EDUCATION ===== -->
+<section id="education" class="section alt">
+  <div class="container reveal">
+    <h2 class="title">Education</h2>
+    <div class="timeline">
+      <div class="tl-item"><span class="date">Now</span><h3>Bachelor of Computer Applications (BCA), First Year</h3>
+        <p>Jain Deemed-to-be University, Kochi. Expected graduation: 2029.</p></div>
+      <div class="tl-item"><span class="date">Previous</span><h3>Higher Secondary (Class 12)</h3>
+        <!-- EDIT: add your school, board, year and marks -->
+        <p>[School name, board and year of completion]</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section id="contact" class="section">
+  <div class="container reveal">
+    <h2 class="title">Contact</h2>
+    <div class="two-col">
+      <div>
+        <p>Have a question or an opportunity? Send me a message.</p>
+        <ul class="contact-list">
+          <li>✉️ <a href="mailto:your.email@example.com">your.email@example.com</a></li>
+          <li>🔗 <a href="https://www.linkedin.com/in/your-username" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li>💻 <a href="https://github.com/your-username" target="_blank" rel="noopener">GitHub</a></li>
+          <li>📍 Kochi, Kerala, India</li>
+        </ul>
+      </div>
+      <form id="contactForm" class="card form" novalidate>
+        <label>Name<input id="cName" type="text" autocomplete="name"></label><small class="err"></small>
+        <label>Email<input id="cEmail" type="email" autocomplete="email"></label><small class="err"></small>
+        <label>Subject<input id="cSubject" type="text"></label><small class="err"></small>
+        <label>Message<textarea id="cMsg" rows="4"></textarea></label><small class="err"></small>
+        <button class="btn primary" type="submit">Open in my email app</button>
+        <p id="formStatus" role="status"></p>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer">© <span id="year"></span> Parvathi V. Built with HTML, CSS and JavaScript.</footer>
+
+<button id="topBtn" class="top-btn" aria-label="Back to top">↑</button>
+<div id="toast" class="toast" role="status"></div>
+
+<!-- Certificate preview window -->
+<div id="modal" class="modal" role="dialog" aria-modal="true" aria-label="Certificate preview">
+  <div class="modal-box">
+    <button id="modalClose" class="icon-btn" aria-label="Close preview">✕</button>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
